@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.onnx
+build/
+install/
+log/
+models/
+data/**/Images/
+data/**/images/

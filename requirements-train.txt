@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python
+PyYAML
+matplotlib
+torch
+timm
+onnx
+onnxruntime
